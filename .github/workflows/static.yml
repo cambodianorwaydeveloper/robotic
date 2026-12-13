@@ -25,7 +25,8 @@ jobs:
   # Single deploy job since we're just deploying
   deploy:
     env:
-      GIT_DEFAULT_HASH: sha256   
+      GIT_DEFAULT_HASH: sha256
+      NODE_OPTIONS: "--trace-deprecation"
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
